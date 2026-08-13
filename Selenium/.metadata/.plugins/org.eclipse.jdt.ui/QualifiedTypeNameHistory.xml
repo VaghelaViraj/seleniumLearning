@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<qualifiedTypeNameHistroy>
+    <fullyQualifiedTypeName name="com.classwork.java.LearningVariables"/>
+    <fullyQualifiedTypeName name="com.homework.java.GlobalVariableSub"/>
+    <fullyQualifiedTypeName name="java.lang.LayerInstantiationException"/>
+    <fullyQualifiedTypeName name="com.classwork.java.LearningEnum"/>
+    <fullyQualifiedTypeName name="com.homework.java.UserInputSubtraction"/>
+    <fullyQualifiedTypeName name="java.util.Scanner"/>
+    <fullyQualifiedTypeName name="java.lang.System"/>
+    <fullyQualifiedTypeName name="com.homework.java.AddSumEnum"/>
+    <fullyQualifiedTypeName name="java.util.ArrayList"/>
+    <fullyQualifiedTypeName name="java.util.Arrays"/>
+    <fullyQualifiedTypeName name="java.lang.String"/>
+    <fullyQualifiedTypeName name="com.classwork.java.LearningMethods"/>
+    <fullyQualifiedTypeName name="com.classwork.java.LearningOverloading"/>
+    <fullyQualifiedTypeName name="java.util.List"/>
+    <fullyQualifiedTypeName name="com.classwork.java.LearningEncapulation"/>
+    <fullyQualifiedTypeName name="java.util.HashMap"/>
+    <fullyQualifiedTypeName name="com.classwork.java.LearningInheriitanceC"/>
+    <fullyQualifiedTypeName name="com.classwork.java.LearningInheriitanceA"/>
+    <fullyQualifiedTypeName name="com.classwork.java.LearningInheriitanceB"/>
+    <fullyQualifiedTypeName name="com.classwork.java.LearningMethodOverridingA"/>
+    <fullyQualifiedTypeName name="com.classwork.java.LearningMethodOverridingB"/>
+</qualifiedTypeNameHistroy>
